@@ -1,7 +1,7 @@
 ## API 명세서
 ### 📌 Base URI : https://asia-northeast3-word-relay-960e7.cloudfunctions.net/api
 
-| URI | 메서드 | 설명 | 담당 |
+| URI | 메서드 | 설명 | 담당 | 바로 가기 |
 | :-----: | :-----: | :-----: | :-----: |
 | /question | POST | 새로운 의뢰 만들기 | 규원 |
 | /question | GET | 모든 의뢰명 가져오기 | 규원 |
