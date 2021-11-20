@@ -13,7 +13,7 @@
 | 변수명 | 타입 | 부가 설명 |
 | :-----: | :-----: | :-----: |
 | questionId | int | 의뢰 아이디 |
-| anserId | int | 단어 아이디 |
+| answerId | int | 단어 아이디 |
 | word | String | 작성 중인 단어 |
 
 - 성공
