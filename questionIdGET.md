@@ -4,11 +4,18 @@
 
 `application/json`
 
+## Request-Params
+| 변수명 | 부가 설명 |
+| :-----: | :-----: |
+| id | question_id |
+
+
 ## Response-Body
 | 변수명 | 타입 | 부가 설명 |
 | :-----: | :-----: | :-----: |
-| questionId | int | - |
-| title | String | - |
+| questionId | int | 의뢰 id |
+| title | String | 의뢰명 |
+| wordNum | int | 단어 글자수 |
 
 <br>
 
@@ -18,22 +25,12 @@
 {
 	"status": 200,
 	"success": true,
-	"message": "모든 의뢰 조회 성공",
+	"message": "의뢰명, 글자수 가져오기 성공",
 	"data": {
-		"questions" : [
-			{
-				"questionId" : 1,
-				"title" : "기획파트원 별명 만들어주세요~~!",
-			},
-			{
-				"questionId" : 2,
-				"title" : "우리 주현이에게 딱 맞는 별명은?",
-			},
-			{
-				"questionId" : 3,
-				"title" : "오늘 저녁 뭐먹지",
-			},
-		]
+               "questionId" : 1,
+	       "title" : "기획파트원 별명 만들어주세요~~!",
+               "wordNum" : 6,
+	}
 }
 
 ```
