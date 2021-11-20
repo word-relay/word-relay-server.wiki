@@ -1,4 +1,4 @@
-# [GET] /api/question
+# [GET] /api/question/:id
 
 ### Request-Header
 
