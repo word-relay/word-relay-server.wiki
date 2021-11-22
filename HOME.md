@@ -10,4 +10,4 @@
 | /answer/:id | PUT | 입력한 글자 저장 | 규원 | [명세서 보기](https://github.com/word-relay/word-relay-server/wiki/answerIdPUT) |
 | /answer/list/:id | GET | 해당 의뢰 완성된 솝조어 좋아요 정렬된 배열 가져오기 | 주현 | [명세서 보기](https://github.com/word-relay/word-relay-server/wiki/answerListIdGET) |
 | /answer/:id | POST | 좋아요 누르기 | 주현 | [명세서 보기](https://github.com/word-relay/word-relay-server/wiki/answerIdPOST) |
-| /best | GET | 명예의 전당 의뢰들 & 답변들 가져오기 | 규원 | [명세서 보기](https://github.com/word-relay/word-relay-server/wiki/bestGET) |
+| /best | GET | 명예의 전당 의뢰들 & 답변들 가져오기 | 주현, 규원 | [명세서 보기](https://github.com/word-relay/word-relay-server/wiki/bestGET) |
